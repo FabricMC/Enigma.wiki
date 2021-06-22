@@ -4,9 +4,9 @@ When launching the GUI, you can specify options on the command line.
 
 Name      | Description
 ---       | ---
--jar      | Jar file to open at startup
--mappings | Mappings directory to open at startup
--profile  | Profile json to apply at startup
+--jar      | Jar file to open at startup
+--mappings | Mappings directory to open at startup
+--profile  | Profile json to apply at startup
 
 ## Editing options
 By default, everything is editable.
