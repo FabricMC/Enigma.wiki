@@ -2,11 +2,12 @@ When launching the GUI, you can specify options on the command line.
 
 ## Basic options
 
-Name      | Description
----       | ---
---jar      | Jar file to open at startup
---mappings | Mappings directory to open at startup
---profile  | Profile json to apply at startup
+Name                | Description
+---                 | ---
+--jar \<path\>      | Jar file to open at startup
+--mappings \<path\> | Mappings directory to open at startup
+--profile  \<path\> | Profile json to apply at startup
+--help              | Print a list of available arguments
 
 ## Editing options
 By default, everything is editable.
